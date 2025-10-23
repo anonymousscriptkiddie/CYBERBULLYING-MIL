@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bloody Shed - Cyberbullying Tragedy</title>
+<style>
+  body {
+    margin: 0;
+    font-family: 'Courier New', monospace;
+    background: #000;
+    color: #f8f8f8;
+    overflow-x: hidden;
+  }
+
+  .glitch {
+    font-size: 2rem;
+    font-weight: bold;
+    position: relative;
+    color: #ff003c;
+    animation: glitch 1s infinite;
+  }
+
+  @keyframes glitch {
+    0% { text-shadow: 2px 0 red, -2px 0 blue; }
+    20% { text-shadow: -2px 0 blue, 2px 0 red; }
+    40% { text-shadow: 2px 2px lime, -2px -2px magenta; }
+    60% { text-shadow: 2px -2px cyan, -2px 2px yellow; }
+    100% { text-shadow: 2px 0 red, -2px 0 blue; }
+  }
+
+  .scene {
+    padding: 3rem;
+    max-width: 900px;
+    margin: auto;
+    line-height: 1.6;
+    opacity: 0;
+    transform: translateY(30px);
+    animation: fadeIn 2s forwards;
+  }
+
+  @keyframes fadeIn {
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+
+  .crime-tape {
+    background: repeating-linear-gradient(45deg, yellow 0, yellow 10px, black 10px, black 20px);
+    color: black;
+    text-align: center;
+    padding: 1rem;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    animation: flicker 2s infinite;
+  }
+
+  @keyframes flicker {
+    0%, 100% { opacity: 1; }
+    50% { opacity: 0.6; }
+  }
+
+  .dialogue {
+    background: rgba(255, 255, 255, 0.05);
+    padding: 1rem 1.5rem;
+    margin: 1.5rem 0;
+    border-left: 3px solid crimson;
+    transition: background 0.3s;
+  }
+
+  .dialogue:hover {
+    background: rgba(255, 255, 255, 0.1);
+  }
+
+  footer {
+    text-align: center;
+    padding: 2rem;
+    font-size: 0.9rem;
+    color: #999;
+  }
+</style>
+</head>
+<body>
+  <div class="crime-tape">Crime Scene - Do Not Cross</div>
+
+  <section class="scene">
+    <h1 class="glitch">Bloody Shed: A Cyberbullying Tragedy</h1>
+    <p><strong>The Couple:</strong> Sharlene & Stanlee<br>
+    <strong>Reporter:</strong> Leenard<br>
+    <strong>Police/SOCO:</strong> Ruzzel<br>
+    <strong>Friend:</strong> Trisha<br>
+    <strong>Commentor:</strong> Jelleine<br>
+    <strong>Witness:</strong> Precious</p>
+
+    <div class="dialogue"><strong>Reporter:</strong> A girl found dead by suicide hanging this morning... with accusations of edited illicit photos from her ex-boyfriend.</div>
+
+    <div class="dialogue"><strong>Trisha:</strong> OMG, is this real? It’s over 750k views!</div>
+
+    <div class="dialogue"><strong>Ruzzel:</strong> Capture her censored body. (He takes a photo while filming the scene.)</div>
+
+    <p>The crowd murmurs... the screen slowly turns to monochrome.</p>
+
+    <h2 class="glitch">Scene 1: Texting</h2>
+    <div class="dialogue"><strong>Sharlene:</strong> I'm not sure if we’ll last...</div>
+    <div class="dialogue"><strong>Stanlee:</strong> Nooo, I love you with all my heart!</div>
+    <div class="dialogue"><strong>Sharlene:</strong> I just need space. It’s complicated.</div>
+
+    <h2 class="glitch">Scene 2: The Upload</h2>
+    <p>Stanlee scrolls through photos, heartbroken. He whispers…</p>
+    <div class="dialogue"><strong>Stanlee:</strong> She left me… she’ll regret it.</div>
+    <p>(The sound of notifications fills the stage.)</p>
+
+    <div class="dialogue"><strong>Jelleine (off-screen):</strong> “Eww, she’s so fake!” “She deserves it!”</div>
+    <div class="dialogue"><strong>Trisha:</strong> Oh no… people are believing it!</div>
+
+    <h2 class="glitch">Scene 3: Comment Section</h2>
+    <div class="dialogue"><strong>Jelleine:</strong> “Caught red-handed!” “Attention seeker!”</div>
+    <div class="dialogue"><strong>Sharlene:</strong> Please stop… I didn’t do anything wrong…</div>
+    <div class="dialogue"><strong>Precious:</strong> Stop spreading lies! The photo was edited!</div>
+
+    <h2 class="glitch">Scene 4: The Aftermath</h2>
+    <div class="dialogue"><strong>Reporter:</strong> The viral image was fabricated… but the truth came too late.</div>
+    <div class="dialogue"><strong>Ruzzel:</strong> The suspect confessed. It’s now a cyber libel case.</div>
+    <div class="dialogue"><strong>Stanlee:</strong> I didn’t mean to hurt her… I just wanted her to feel what I felt…</div>
+
+    <p>Trisha smirks suspiciously — her hidden involvement remains under investigation.</p>
+
+    <h2 class="glitch">Final Scene: The Lesson</h2>
+    <div class="dialogue"><strong>Ruzzel:</strong> And it ends with silence you can never undo.</div>
+    <div class="dialogue"><strong>Leenard:</strong> Stop sharing. Stop mocking. Stop destroying.</div>
+
+    <p class="glitch">#StopCyberbullying #JusticeForSharlene #ThinkBeforeYouClick</p>
+  </section>
+
+  <div class="crime-tape">End of Case File</div>
+
+  <footer>
+    <p>Directed by Prexcious & Group | For Educational Awareness</p>
+  </footer>
+
+<script>
+  // Simple glitch flicker + transition effects
+  const scenes = document.querySelectorAll('.scene');
+  window.addEventListener('scroll', () => {
+    scenes.forEach(scene => {
+      const rect = scene.getBoundingClientRect();
+      if (rect.top < window.innerHeight - 100) {
+        scene.style.opacity = 1;
+        scene.style.transform = 'translateY(0)';
+      }
+    });
+  });
+
+  // Random glitch text flicker
+  setInterval(() => {
+    document.querySelectorAll('.glitch').forEach(el => {
+      el.style.opacity = Math.random() > 0.2 ? 1 : 0.8;
+    });
+  }, 200);
+</script>
+</body>
+</html>
